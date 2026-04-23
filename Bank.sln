@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank", "Bank\Bank.csproj", "{C641BD0F-5A96-4338-B56A-2BFCF0222A72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTest", "BankTest\BankTest.csproj", "{D01C16A1-7621-49C2-9764-41C840D57CA0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C641BD0F-5A96-4338-B56A-2BFCF0222A72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C641BD0F-5A96-4338-B56A-2BFCF0222A72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C641BD0F-5A96-4338-B56A-2BFCF0222A72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C641BD0F-5A96-4338-B56A-2BFCF0222A72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D01C16A1-7621-49C2-9764-41C840D57CA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D01C16A1-7621-49C2-9764-41C840D57CA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D01C16A1-7621-49C2-9764-41C840D57CA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D01C16A1-7621-49C2-9764-41C840D57CA0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {021D0BD5-9F26-4945-8A35-D1BC2BE66E19}
+	EndGlobalSection
+EndGlobal
